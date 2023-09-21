@@ -17,6 +17,7 @@ Estuvimos mirando un par de videos de youtube:
 
 
 ## Semana del 18 de Septiembre
+Investigamos y documentamos acerca de ESP32, requerimientos energéticos, antena WIFI, configuración de puertos, entre otros.
 Estuvimos intentando de hacer la portacion de ROS 
 
 Nos encontramos con un par de dificultades ....
