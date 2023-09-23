@@ -18,11 +18,18 @@ Estuvimos mirando un par de videos de youtube:
 
 ## Semana del 18 de Septiembre
 Investigamos y documentamos acerca de ESP32, requerimientos energéticos, antena WIFI, configuración de puertos, entre otros.
+
 Estuvimos intentando de hacer la portación de ROS.
+
 Nos encontramos con un par de dificultades con utilizar una maquina virtual como un agente ROS. 
+
 Aca un documento con el sufrimiento vivido en la instalación de micro ROS: pdf
+
 ....
+
 Logramos cargar un código de micro ROS llamado int32_publisher dentro del ESP32
+
 (link a tutorial: https://github.com/micro-ROS/micro_ros_espidf_component )
+
 ![Screenshot from 2023-09-23 12-56-02](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/00c491fc-2de4-4c83-ba30-dc836437cab1)
 
