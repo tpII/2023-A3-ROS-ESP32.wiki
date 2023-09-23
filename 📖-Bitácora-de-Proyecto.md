@@ -5,7 +5,9 @@ Investigamos sobre la portación de micro ROS a ESP32.
 
 Estuvimos viendo que materiales íbamos a necesitar y organizamos los pasos a seguir.
 
-Organizamos las tareas a realizar, hicimos un diagrama de GANTT : https://www.notion.so/e095f573486840e5811eea726c760dfa?v=0af93cdfb5b34d6bb4a1f8eaeb97b457&pvs=4
+Organizamos las tareas a realizar, hicimos un diagrama de GANTT : 
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/2f710061-6bcc-4fca-9eac-ae83b4eee6e9)
+
 
 Encontramos un libro que nos ayudo con la investigación: Koubaa, A. (Ed.). (2023). Robot Operating System (ROS): The Complete Reference (Volume 7). College of Computer Science and Information Systems, Prince Sultan University, Riyadh, Saudi Arabia. Springer Nature Switzerland AG.
 
