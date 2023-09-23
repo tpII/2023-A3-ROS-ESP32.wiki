@@ -35,3 +35,7 @@ Logramos cargar un código de micro ROS llamado int32_publisher dentro del ESP32
 
 ![Screenshot from 2023-09-23 12-56-02](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/00c491fc-2de4-4c83-ba30-dc836437cab1)
 
+
+Creamos las ramas:
+
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/e5727ba7-664f-4e1b-a8d7-fb9d7200efdc)
