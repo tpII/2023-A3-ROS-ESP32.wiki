@@ -39,3 +39,18 @@ Logramos cargar un código de micro ROS llamado int32_publisher dentro del ESP32
 Creamos las ramas:
 
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/e5727ba7-664f-4e1b-a8d7-fb9d7200efdc)
+
+
+## Semana del 25 de Septiembre
+Continuamos con la portación de microROS a ESP32, ya viendo era posible hacerlo en una maquina virtual habiendolo hecho en una PC con PopOS.
+
+Investigamos un poco mas de la interfaz web para realizar el joystick para el movimiento del auto.
+
+## Semana del 2 de Octubre
+Se logro la portación de microROS a ESP32 usando códigos de ejemplo provistos por la libreria.
+
+Estamos leyendo los ejemplos para entender mejor el funcionamiento de microROS.
+
+
+
+
