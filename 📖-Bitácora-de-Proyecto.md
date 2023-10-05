@@ -51,6 +51,14 @@ Se logro la portación de microROS a ESP32 usando códigos de ejemplo provistos 
 
 Estamos leyendo los ejemplos para entender mejor el funcionamiento de microROS.
 
+Logramos genera un ejemplo de pagina web utilizando el siguiente codigo:
+
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/d8077e92-803a-4893-8796-e41e4cb758ee)
+
+Obteniendose algo muy simple:
+
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/6214703f-a55d-4959-bfac-e83814e48491)
+
 
 
 
