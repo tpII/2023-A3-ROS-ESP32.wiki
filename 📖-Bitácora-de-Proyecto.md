@@ -67,3 +67,7 @@ Creamos mas ramas y subimos el codigo de la página web:
 
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/fa4ebfba-ce4a-4c6f-9ecd-694751461fc2)
 
+pusheamos todo al git:
+
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/f58d55f6-0f26-4812-b136-7bbd26db7fad)
+
