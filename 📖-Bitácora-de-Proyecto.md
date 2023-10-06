@@ -59,6 +59,7 @@ Obteniendose algo muy simple:
 
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/6214703f-a55d-4959-bfac-e83814e48491)
 
+Logramos un formato mas lindo:
 
-
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/5b95a0e5-1393-4ed1-aa42-90d269171a15)
 
