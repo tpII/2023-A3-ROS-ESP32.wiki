@@ -71,3 +71,7 @@ pusheamos todo al git:
 
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/f58d55f6-0f26-4812-b136-7bbd26db7fad)
 
+merge con rama develop:
+
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/21c9552c-4638-4ae1-8d81-57271e1c8a52)
+
