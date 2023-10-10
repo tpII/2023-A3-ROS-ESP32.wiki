@@ -75,3 +75,6 @@ merge con rama develop:
 
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/21c9552c-4638-4ae1-8d81-57271e1c8a52)
 
+
+## Semana del 9 de Octubre
+
