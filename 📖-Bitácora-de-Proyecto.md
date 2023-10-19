@@ -78,10 +78,10 @@ merge con rama develop:
 
 ## Semana del 9 de Octubre
 
-Investigamos del uso de pines de propósito general (GPIO) del ESP32 dentro de la extensión de ESPRESSIF. Leímos la siguiente guía: https://embeddedexplorer.com/esp32-gpio-tutorial/ 
+* Investigamos del uso de pines de propósito general (GPIO) del ESP32 dentro de la extensión de ESPRESSIF. Leímos la siguiente guía: https://embeddedexplorer.com/esp32-gpio-tutorial/ 
 
-Analizamos los distintos ejemplos disponibles para el manejo de tópicos de un nodo microROS, utilizamos el siguiente link: https://github.com/uLipe/microROS-esp32-fun/tree/master
+* Analizamos los distintos ejemplos disponibles para el manejo de tópicos de un nodo microROS, utilizamos el siguiente link: https://github.com/uLipe/microROS-esp32-fun/tree/master
 
-Analizamos el uso de la consola ROS2 para publicar manualmente información en los tópicos disponibles, utilizamos el link: https://roboticsbackend.com/ros2-topic-cmd-line-tool-debug-ros2-topics-from-the-terminal/
+* Analizamos el uso de la consola ROS2 para publicar manualmente información en los tópicos disponibles, utilizamos el link: https://roboticsbackend.com/ros2-topic-cmd-line-tool-debug-ros2-topics-from-the-terminal/
 
-Por último, hicimos la prueba de encender y apagar un LED, el cual se puede observar en el siguiente video subido a youtube: https://youtu.be/FwCSLoq9AoY?si=uY-M7wjv_K6fgwtN
+* Por último, hicimos la prueba de encender y apagar un LED, el cual se puede observar en el siguiente video subido a youtube: https://youtu.be/FwCSLoq9AoY?si=uY-M7wjv_K6fgwtN
