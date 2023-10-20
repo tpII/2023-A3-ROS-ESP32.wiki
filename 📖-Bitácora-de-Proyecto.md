@@ -87,7 +87,6 @@ merge con rama develop:
 * Por último, hicimos la prueba de encender y apagar un LED, el cual se puede observar en el siguiente video subido a youtube: https://youtu.be/FwCSLoq9AoY?si=uY-M7wjv_K6fgwtN
 
 
-
 ## Semana del 16 de Octubre
 
 Estuvimos investigando el backend de la pagina web que va a controlar el auto y prender dos Leds. 
@@ -96,3 +95,5 @@ Logramos levantar el servidor en un localhost y a traves de la ip publica accede
 
 Utilizamos el siguiente codigo:
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/113917101/f7ab3769-03c7-42ab-8ebf-223f90a79a37)
+
+Logramos prender y apagar un LED con una simple página web conectada al agente microROS, aquí hay un video demostrando lo logrado: https://www.youtube.com/watch?v=gTUDyCnPE6I
