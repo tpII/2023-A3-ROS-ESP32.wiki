@@ -97,3 +97,15 @@ Utilizamos el siguiente codigo:
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/113917101/f7ab3769-03c7-42ab-8ebf-223f90a79a37)
 
 Logramos prender y apagar un LED con una simple página web conectada al agente microROS, aquí hay un video demostrando lo logrado: https://www.youtube.com/watch?v=gTUDyCnPE6I
+
+Utilizamos los siguientes enlaces para lograr lo que se ve en el video:
+
+* Librería utilizada para la comunicación de la página: https://github.com/RobotWebTools/roslibjs/tree/develop
+
+* Documentación de ROS bridge: https://wiki.ros.org/rosbridge_suite/Tutorials/RunningRosbridge
+
+* Uso de ROS bridge con ROS2: https://foxglove.dev/blog/using-rosbridge-with-ros2
+
+* Ejemplo de express con ROS: https://github.com/woshidag/ros-express/blob/master/index.js
+
+* Documentación express js: http://expressjs.com/en/4x/api.html#req
