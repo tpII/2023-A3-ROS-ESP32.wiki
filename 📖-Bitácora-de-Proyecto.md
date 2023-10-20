@@ -91,9 +91,9 @@ merge con rama develop:
 
 Estuvimos investigando el backend de la pagina web que va a controlar el auto y prender dos Leds. 
 
-Logramos levantar el servidor en un localhost y a traves de la ip publica acceder a traves de un celular u otra computadora.
+Logramos levantar el servidor en un localhost y a través de la IP local acceder a través de un celular u otra computadora.
 
-Utilizamos el siguiente codigo:
+Utilizamos el siguiente código:
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/113917101/f7ab3769-03c7-42ab-8ebf-223f90a79a37)
 
 Logramos prender y apagar un LED con una simple página web conectada al agente microROS, aquí hay un video demostrando lo logrado: https://www.youtube.com/watch?v=gTUDyCnPE6I
