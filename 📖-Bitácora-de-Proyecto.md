@@ -115,4 +115,16 @@ Además, pusheamos los cambios del feature al repositorio en la rama develop.
 
 ## Semana del 23 de Octubre
 
-Investigamos sobre el pwm en ESP32 para la implementación en los motores dados por la cátedra. Así comenzamos a mover el autito. 
+Investigamos sobre el pwm en ESP32 para la implementación en los motores dados por la cátedra. Así comenzamos a mover el autito.
+
+Utilizamos la siguientes librerías para la investigación: https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/peripherals/mcpwm.html
+
+## Semana del 30 de Octubre 
+
+Implementamos un suscriptor de tópico dentro de micro ROS para recibir las coordenadas X e Y del joystick, para eso utilizamos un tipo de mensaje estándar llamado "Vector 3": https://docs.ros.org/en/melodic/api/geometry_msgs/html/msg/Vector3.html
+
+Implementamos el joystick dentro de nuestra interfaz web, logrando hacer que cada vez que se modifique su estado se publiquen las nuevas coordenadas en el mismo tópico que esta escuchando nuestra ESP32. 
+
+Para la creación del joystick utilizamos la siguiente referencia: https://www.instructables.com/Making-a-Joystick-With-HTML-pure-JavaScript/
+
+Por último testeamos el funcionamiento de las librerías PWM en nuestra ESP32.
