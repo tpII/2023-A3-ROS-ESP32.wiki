@@ -130,7 +130,7 @@ Para la creación del joystick utilizamos la siguiente referencia: https://www.i
 Por último testeamos el funcionamiento de las librerías PWM en nuestra ESP32.
 
 Utilizamos el siguiente subscriptor al tópico de las velocidades del motor:
-![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/74282241/c9bd9341-2ff8-4953-9855-abc13149d27f)
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/74282241/bd6067d1-9e1b-41b9-90a2-abf9744b5b5d)
 
 Agregamos que del lado del cliente se realize el pre-procesamiento de coordenadas a velocidades de motor: 
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/74282241/8b515efd-fd4b-4a11-845b-3caf746cafc2)
