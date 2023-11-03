@@ -128,3 +128,12 @@ Implementamos el joystick dentro de nuestra interfaz web, logrando hacer que cad
 Para la creación del joystick utilizamos la siguiente referencia: https://www.instructables.com/Making-a-Joystick-With-HTML-pure-JavaScript/
 
 Por último testeamos el funcionamiento de las librerías PWM en nuestra ESP32.
+
+Utilizamos el siguiente subscriptor al tópico de las velocidades del motor:
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/74282241/c9bd9341-2ff8-4953-9855-abc13149d27f)
+
+Agregamos que del lado del cliente se realize el pre-procesamiento de coordenadas a velocidades de motor: 
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/74282241/8b515efd-fd4b-4a11-845b-3caf746cafc2)
+
+Por último testeamos el funcionamiento del mismo en un ambiente controlado:
+https://youtube.com/shorts/TSA_1KL3Y0A?si=553IGrpWMCNGsesD
