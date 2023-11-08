@@ -137,3 +137,9 @@ Agregamos que del lado del cliente se realize el pre-procesamiento de coordenada
 
 Por último testeamos el funcionamiento del mismo en un ambiente controlado:
 https://youtube.com/shorts/TSA_1KL3Y0A?si=553IGrpWMCNGsesD
+
+## Semana del 6 de Noviembre
+
+Investigamos sobre la implementación del ultrasonido en el auto para prevenir que se choque con objetos a menos de medio metro.
+
+Implementamos el ultrasonido, aunque se nos esta presentando una dificultad a la hora de hacer que tres tópicos funcionen a la vez (los motores, el LED y el ultrasonido).
