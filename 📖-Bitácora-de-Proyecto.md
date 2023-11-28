@@ -143,3 +143,26 @@ https://youtube.com/shorts/TSA_1KL3Y0A?si=553IGrpWMCNGsesD
 Investigamos sobre la implementación del ultrasonido en el auto para prevenir que se choque con objetos a menos de medio metro.
 
 Implementamos el ultrasonido, aunque se nos esta presentando una dificultad a la hora de hacer que tres tópicos funcionen a la vez (los motores, el LED y el ultrasonido).
+
+## Semana del 13 de Noviembre
+
+Fuimos a comprar los materiales para hacer la PCB. 
+
+Investigamos el tema de los tópicos, porque no se podían usar mas de dos, intentamos de enviar un string con toda la información necesaria en un solo tópico.
+
+## Semana del 20 de Noviembre
+
+Terminamos de hacer el diseño de la PCB. Empezamos a soldar los componentes en la placa.
+
+Además, investigamos sobre el uso de memoria de las tareas del ESP32 y el uso de memoria de microROS; para no enviar un string.
+
+Nos basamos en las siguientes fuentes:
+* https://micro.ros.org/docs/concepts/benchmarking/memo_prof/
+* https://micro.ros.org/docs/concepts/rtos/comparison/
+* https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/kconfig.html
+
+De esta forma podemos ver si el limitante de suscriptores se debe a un tamaño de pila asignado a ala tarea inferior al necesario.
+
+## Semana del 27 de Noviembre
+
+Terminamos de soldar el PCB.
