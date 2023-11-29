@@ -148,7 +148,7 @@ Implementamos el ultrasonido, aunque se nos esta presentando una dificultad a la
 
 Fuimos a comprar los materiales para hacer la PCB. 
 
-Investigamos el tema de los tópicos, porque no se podían usar mas de dos, intentamos de enviar un string con toda la información necesaria en un solo tópico.
+Investigamos el tema de los tópicos, porque no se podían usar mas de dos, intentamos enviar un string con toda la información necesaria en un solo tópico.
 
 ## Semana del 20 de Noviembre
 
@@ -165,4 +165,9 @@ De esta forma podemos ver si el limitante de suscriptores se debe a un tamaño d
 
 ## Semana del 27 de Noviembre
 
-Terminamos de soldar el PCB.
+Terminamos de soldar el PCB..
+
+![Imagen de WhatsApp 2023-11-28 a las 17 19 02_a74532f8](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/bf6e0ea1-459f-4f13-a452-9f0c2657c3a0)
+
+![Imagen de WhatsApp 2023-11-28 a las 17 19 05_22bf8a3e](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/cdfd7c9a-088e-4656-b993-b1c10fd7d5dc)
+
