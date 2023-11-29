@@ -165,9 +165,17 @@ De esta forma podemos ver si el limitante de suscriptores se debe a un tamaño d
 
 ## Semana del 27 de Noviembre
 
-Terminamos de soldar el PCB..
+Terminamos de soldar el PCB. En las siguientes imagenes se puede observar el autito con la PCB incluida:
 
 ![Imagen de WhatsApp 2023-11-28 a las 17 19 02_a74532f8](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/bf6e0ea1-459f-4f13-a452-9f0c2657c3a0)
 
 ![Imagen de WhatsApp 2023-11-28 a las 17 19 05_22bf8a3e](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/cdfd7c9a-088e-4656-b993-b1c10fd7d5dc)
 
+Investigando mas a fondo el tema de la pila, nos encontramos que este no era el problema, sino que hay dos valores que contienen la cantidad de publicadores y la cantidad de suscriptores que ya vienen por defecto. Estos los sobreescribimos en el codigo, buildeando de nuevo todo. Entonces pudimos resolver el problema de la cantidad de tópicos. 
+
+Utilizamos el siguiente recurso para descubrir esto:
+* https://micro.ros.org/docs/tutorials/advanced/microxrcedds_rmw_configuration/
+* https://github.com/micro-ROS/micro_ros_setup/issues/180
+
+En la siguiente imagen se puede observar los valores modificados:
+![Imagen de WhatsApp 2023-11-29 a las 01 26 40_0693f481](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/8b13346b-69e9-47e8-b736-0fda6e13b975)
