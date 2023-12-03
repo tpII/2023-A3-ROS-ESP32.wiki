@@ -186,4 +186,4 @@ Actualizamos la interfaz web:
 ## Semana 4 de Diciembre 
 Finalización del proyecto. 
 Entrega de informe final.
-Creación del Realesce. 
+Creación del Release. 
