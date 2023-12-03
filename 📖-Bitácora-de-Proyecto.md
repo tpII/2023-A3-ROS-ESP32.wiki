@@ -179,3 +179,11 @@ Utilizamos el siguiente recurso para descubrir esto:
 
 En la siguiente imagen se puede observar los valores modificados:
 ![Imagen de WhatsApp 2023-11-29 a las 01 26 40_0693f481](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/8b13346b-69e9-47e8-b736-0fda6e13b975)
+
+Actualizamos la interfaz web:
+![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/9c7af7f4-1ff9-48e9-9715-a88e7c0da4dd)
+
+##Semana 4 de Diciembre 
+Finalización del proyecto. 
+Entrega de informe final.
+Creación del Realesce. 
