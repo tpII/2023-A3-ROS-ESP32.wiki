@@ -183,7 +183,7 @@ En la siguiente imagen se puede observar los valores modificados:
 Actualizamos la interfaz web:
 ![image](https://github.com/tpII/2023-A3-ROS-ESP32/assets/89547839/9c7af7f4-1ff9-48e9-9715-a88e7c0da4dd)
 
-##Semana 4 de Diciembre 
+## Semana 4 de Diciembre 
 Finalización del proyecto. 
 Entrega de informe final.
 Creación del Realesce. 
